@@ -180,5 +180,8 @@
     <ClCompile Include="Code\Engine\UI\MenuElementTests.cpp">
       <Filter>Source Files\Engine\UI</Filter>
     </ClCompile>
+    <ClCompile Include="Code\Engine\UI\PaginatedMenuTests.cpp">
+      <Filter>Source Files\Engine\UI</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

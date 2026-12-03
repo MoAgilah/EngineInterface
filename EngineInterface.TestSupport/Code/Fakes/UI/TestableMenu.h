@@ -1,5 +1,6 @@
 #pragma once
 
+#include "../Drawables/FakeText.h"
 #include "../Drawables/FakeShape.h"
 #include "../UI/TestableMenuCursor.h"
 #include <Engine/Interface/UI/IMenu.h>
