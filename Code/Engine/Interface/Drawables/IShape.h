@@ -20,11 +20,11 @@ public:
 
 	virtual void SetRotation(float rotation) = 0;
 
-	virtual Colour GetFillColour() = 0;
-	virtual void SetFillColour(const Colour& col) = 0;
+	virtual Colour GetFillColour() const = 0;
+	virtual void SetFillColour(Colour col) = 0;
 
-	virtual Colour GetOutlineColour() = 0;
-	virtual void SetOutlineColour(const Colour& col) = 0;
+	virtual Colour GetOutlineColour() const = 0;
+	virtual void SetOutlineColour(Colour col) = 0;
 
 	virtual float GetOutlineThickness() = 0;
 	virtual void SetOutlineThickness(float scale) = 0;

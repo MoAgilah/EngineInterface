@@ -46,12 +46,12 @@ public:
         FakeDrawable<FakeSprite>::SetPosition(pos);
     }
 
-    const Colour& GetColour() override
+    Colour GetColour() const override
     {
         return colour;
     }
 
-    void SetColour(const Colour& col) override
+    void SetColour(Colour col) override
     {
         setColourCount++;
 

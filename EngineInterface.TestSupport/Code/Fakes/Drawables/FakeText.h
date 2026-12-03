@@ -34,11 +34,11 @@ public:
 	unsigned int GetCharSize() override { return m_config.m_charSize; }
 	void SetCharSize(unsigned int charSize) override { m_config.m_charSize = charSize; }
 
-	const Colour& GetOutlineColour() override { return outlineColour; }
-	void SetOutlineColour(const Colour& colour) override { outlineColour = colour; }
+	Colour GetOutlineColour() const override { return outlineColour; }
+	void SetOutlineColour(Colour colour) override { outlineColour = colour; }
 
-	const Colour& GetFillColour() override { return fillColour;  }
-	void SetFillColour(const Colour& colour) override
+	Colour GetFillColour() const override { return fillColour;  }
+	void SetFillColour(Colour colour) override
 	{
 		setFillColourCount++;
 

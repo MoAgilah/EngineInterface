@@ -26,11 +26,11 @@ public:
 
 	void SetRotation(float rotation) {}
 
-	Colour GetFillColour() { return Colour(); }
-	void SetFillColour(const Colour& col) {}
+	Colour GetFillColour() const override { return Colour(); }
+	void SetFillColour(Colour col) override {}
 
-	Colour GetOutlineColour() { return Colour(); }
-	void SetOutlineColour(const Colour& col) {}
+	Colour GetOutlineColour() const override { return Colour(); }
+	void SetOutlineColour(Colour col) override {}
 
 	float GetOutlineThickness() { return 0.0f; }
 	void SetOutlineThickness(float scale) {}

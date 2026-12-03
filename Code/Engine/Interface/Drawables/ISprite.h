@@ -22,11 +22,11 @@ public:
 
 	virtual bool SetTexture(const std::string& texId) = 0;
 
-	virtual const Colour& GetColour() = 0;
-	virtual void SetColour(const Colour& colour) = 0;
+	virtual Colour GetColour() const = 0;
+	virtual void SetColour(Colour colour) = 0;
 
-	const Colour& GetDefaultColour() const { return m_defaultColour; }
-	void SetDefaultColour(const Colour& colour) { m_defaultColour = colour; }
+	Colour GetDefaultColour() const { return m_defaultColour; }
+	void SetDefaultColour(Colour colour) { m_defaultColour = colour; }
 
 	virtual void SetDirection(bool dir) = 0;
 
