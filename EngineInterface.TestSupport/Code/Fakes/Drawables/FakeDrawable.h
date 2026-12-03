@@ -34,8 +34,6 @@ public:
 
 protected:
 
-    int test;
-
     Vector2f m_position;
     Vector2f m_origin;
     Vector2f m_size;

@@ -13,22 +13,20 @@ IMenu* PaginatedMenu::AddMenu(std::shared_ptr<IMenu> menu)
 
 IMenu* PaginatedMenu::GetMenuByNumber(int menuNo)
 {
-	if (m_menuPages.empty())
-		return nullptr;
-
-	if (menuNo >= 0 && menuNo < static_cast<int>(m_menuPages.size()))
+	if (menuNo >= 0 &&
+		static_cast<size_t>(menuNo) < m_menuPages.size())
+	{
 		return m_menuPages[menuNo].get();
+	}
 
 	return nullptr;
 }
 
 void PaginatedMenu::Update(float deltaTime)
 {
-	if (m_currentMenuNum >= m_menuPages.size())
-		return;
+	auto* currPage = GetCurrentMenu();
 
-	auto* currPage = m_menuPages[m_currentMenuNum].get();
-	if (!CheckNotNull(currPage, std::format("Invalid Pointer 'currPage' from m_menuPages[{}]", m_currentMenuNum)))
+	if (!currPage)
 		return;
 
 	currPage->Update(deltaTime);
@@ -39,11 +37,9 @@ void PaginatedMenu::Render(IRenderer* renderer)
 	if (!CheckNotNull(renderer, "Invalid Pointer 'renderer'"))
 		return;
 
-	if (m_currentMenuNum >= m_menuPages.size())
-		return;
+	auto* currPage = GetCurrentMenu();
 
-	auto* currPage = m_menuPages[m_currentMenuNum].get();
-	if (!CheckNotNull(currPage, std::format("Invalid Pointer 'currPage' from m_menuPages[{}]", m_currentMenuNum)))
+	if (!currPage)
 		return;
 
 	currPage->Render(renderer);
