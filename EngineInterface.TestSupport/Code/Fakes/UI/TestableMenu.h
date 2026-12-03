@@ -1,5 +1,6 @@
 #pragma once
 
+#include "../Drawables/FakeText.h"
 #include "../Drawables/FakeShape.h"
 #include "../UI/TestableMenuCursor.h"
 #include <Engine/Interface/UI/IMenu.h>
@@ -15,8 +16,16 @@ public:
 
 	void Update(float deltaTime) override
 	{
+		updateCallCount++;
 		IMenu::Update(deltaTime);
 	}
+
+	void Render(IRenderer* renderer) override
+	{
+		renderCallCount++;
+		IMenu::Render(renderer);
+	}
+
 
 	IDrawable* GetMenuSpace() { return m_menuSpace.get(); }
 
@@ -128,4 +137,6 @@ public:
 	Vector2f receivedCellSize{};
 	float receivedOutlineThickness = 0.f;
 	int factoryCallCount = 0;
+	int updateCallCount = 0;
+	int renderCallCount = 0;
 };
