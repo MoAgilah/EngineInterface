@@ -20,7 +20,7 @@ struct Colour
 
     // Conversions to/from SFML
     operator sf::Color() const;
-    Colour(const sf::Color& c);
+    Colour(sf::Color c);
     sf::Color ToSFML() const;
 
 #endif
