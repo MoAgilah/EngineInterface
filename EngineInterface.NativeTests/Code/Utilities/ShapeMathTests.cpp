@@ -7,7 +7,7 @@ using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 
 namespace Utilities
 {
-	TEST_CLASS(ColourTests)
+	TEST_CLASS(ShapeMathTests)
 	{
 	public:
 		// ======================================================
