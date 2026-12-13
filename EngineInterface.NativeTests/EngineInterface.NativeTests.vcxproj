@@ -209,10 +209,10 @@
     <ClCompile Include="Code\Utilities\MovementStateTests.cpp" />
     <ClCompile Include="Code\Utilities\RectTests.cpp" />
     <ClCompile Include="Code\Utilities\ResourceLoaderTests.cpp" />
+    <ClCompile Include="Code\Utilities\ShapeMathTests.cpp" />
     <ClCompile Include="Code\Utilities\ThreadContextTests.cpp" />
     <ClCompile Include="Code\Utilities\Vector2Tests.cpp" />
     <ClCompile Include="Code\Utilities\Vector3Tests.cpp" />
-    <ClCompile Include="ShapeMathTests.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
