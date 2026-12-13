@@ -183,5 +183,8 @@
     <ClCompile Include="Code\Engine\UI\PaginatedMenuTests.cpp">
       <Filter>Source Files\Engine\UI</Filter>
     </ClCompile>
+    <ClCompile Include="ShapeMathTests.cpp">
+      <Filter>Source Files\Utilities</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
